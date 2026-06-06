@@ -1,0 +1,6 @@
+{
+  "name": "Perler Bead Pattern Generator",
+  "description": "An interactive single-screen workspace to design and customize fuse bead layouts. Upload images, preview realistic bead or flat melt textures, modify pegboards, and track exact bead color counts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
